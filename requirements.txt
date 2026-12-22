@@ -138,7 +138,7 @@ pyfiglet==1.0.3
 Pygments==2.19.2
 PyPika==0.48.9
 pyproject_hooks==1.2.0
-pytest==8.4.1
+pytest==9.0.3
 pytest-asyncio==0.26.0
 pytest-benchmark==5.1.0
 pytest-codspeed==4.0.0
