@@ -34,7 +34,7 @@ fastavro==1.11.1
 filelock==3.18.0
 flatbuffers==25.2.10
 frozenlist==1.7.0
-fsspec==2025.7.0
+fsspec==2026.6.0
 google-auth==2.40.3
 google-genai==1.27.0
 googleapis-common-protos==1.70.0
